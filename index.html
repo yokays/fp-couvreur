@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FP Couvreur — Expert Toiture Seine-et-Marne (77) | Couvreur Professionnel Fontainebleau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:#C9A84C;
+  --orange-hover:#B8963A;
+  --orange-light:#DDBF6E;
+  --dark:#1B2A4A;
+  --dark2:#152240;
+  --text:#1B2A4A;
+  --text-light:#566985;
+  --white:#fff;
+  --bg:#f5f6f8;
+  --blue:#1B2A4A;
+  --green:#28a745;
+  --red:#dc3545;
+  --gray:#6c757d;
+  --navy:#1B2A4A;
+  --gold:#C9A84C;
+  --gold-light:#DDBF6E;
+  --shadow:0 2px 15px rgba(27,42,74,0.1);
+  --shadow-lg:0 5px 30px rgba(27,42,74,0.15);
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Open Sans',sans-serif;color:var(--text);background:var(--white);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4,h5,h6{font-family:'Montserrat',sans-serif}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{border:none;background:none;cursor:pointer;font-family:inherit}
+ul{list-style:none}
+
+/* ===== HEADER ===== */
+.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--white);box-shadow:0 2px 10px rgba(0,0,0,0.08);height:70px;display:flex;align-items:center}
+.header-inner{max-width:1300px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;width:100%;gap:16px}
+.logo-area{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-img{width:auto;height:55px;display:flex;align-items:center}
+.logo-img img{height:55px;width:auto;object-fit:contain}
+.location-badge{display:none;align-items:center;gap:6px;background:#f5f5f5;border:1px solid #e0e0e0;border-radius:50px;padding:8px 18px;font-size:0.82rem;color:var(--text);font-weight:500;white-space:nowrap}
+@media(min-width:900px){.location-badge{display:flex}}
+.nav-links{display:none;align-items:center;gap:28px}
+@media(min-width:1024px){.nav-links{display:flex}}
+.nav-links a{font-family:'Montserrat',sans-serif;font-size:0.85rem;font-weight:700;color:var(--text);text-transform:uppercase;letter-spacing:0.5px;transition:color 0.3s}
+.nav-links a:hover{color:var(--orange)}
+.header-right{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.btn-phone-header{display:none;align-items:center;gap:10px;background:var(--dark);color:var(--white);padding:10px 22px;border-radius:50px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:0.9rem;transition:all 0.3s;box-shadow:0 3px 12px rgba(27,42,74,0.3)}
+.btn-phone-header:hover{background:#152240;transform:translateY(-1px)}
+.btn-phone-header .phone-icon{font-size:1.1rem}
+.btn-phone-header .label{font-size:0.65rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.85)}
+.btn-phone-header .number{font-size:0.95rem;font-weight:800;letter-spacing:0.5px}
+@media(min-width:768px){.btn-phone-header{display:flex}}
+.hamburger{display:flex;flex-direction:column;gap:5px;padding:8px}
+@media(min-width:1024px){.hamburger{display:none}}
+.hamburger span{display:block;width:26px;height:3px;background:var(--text);border-radius:3px;transition:0.3s}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,6px)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-6px)}
+
+/* Mobile Menu */
+.mobile-menu{position:fixed;top:70px;left:0;right:0;bottom:0;background:var(--white);z-index:999;padding:20px;transform:translateY(-120%);transition:transform 0.35s ease;overflow-y:auto}
+.mobile-menu.open{transform:translateY(0)}
+.mobile-menu a{display:block;font-family:'Montserrat',sans-serif;font-size:1.1rem;font-weight:700;padding:16px 0;border-bottom:1px solid #eee;color:var(--text);text-transform:uppercase}
+.mobile-menu .mobile-cta{margin-top:20px;display:block;background:var(--orange);color:var(--white);text-align:center;padding:16px;border-radius:10px;font-size:1rem;font-weight:700}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding-top:70px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:
+  linear-gradient(135deg, rgba(27,42,74,0.88) 0%, rgba(27,42,74,0.82) 30%, rgba(20,35,65,0.85) 70%, rgba(15,25,50,0.9) 100%),
+  url('couvreur-1920x1284.jpg') center/cover no-repeat;
+  z-index:1}
+.hero-bg::before{content:'';position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%231B2A4A" width="1200" height="800" opacity="0.15"/><polygon points="200,100 600,50 400,300" fill="%23C9A84C" opacity="0.05"/><polygon points="800,200 1100,100 900,400" fill="%23C9A84C" opacity="0.03"/></svg>') center/cover;opacity:0.3}
+.hero-pattern{position:absolute;inset:0;z-index:1;background:
+  radial-gradient(circle at 30% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+  radial-gradient(circle at 80% 30%, rgba(201,168,76,0.05) 0%, transparent 40%)}
+.hero-content{position:relative;z-index:2;max-width:1300px;margin:0 auto;padding:60px 20px;display:grid;grid-template-columns:1fr;gap:40px;align-items:start;width:100%}
+@media(min-width:1024px){.hero-content{grid-template-columns:1fr 420px}}
+
+.hero-text{color:var(--white);padding-top:20px}
+.hero-tag{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.25);backdrop-filter:blur(4px);padding:10px 24px;border-radius:50px;font-family:'Montserrat',sans-serif;font-size:0.82rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:28px;color:var(--white)}
+.hero h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;text-transform:uppercase;line-height:1.2;margin-bottom:24px;text-shadow:0 2px 8px rgba(0,0,0,0.3);letter-spacing:1px}
+.hero-desc{font-size:clamp(0.95rem,1.8vw,1.1rem);line-height:1.8;margin-bottom:12px;color:rgba(255,255,255,0.9);max-width:640px}
+.hero-desc strong{color:var(--white);font-weight:700}
+.hero-highlight{color:var(--orange-light);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.btn-services{display:inline-flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-size:0.95rem;font-weight:700;color:var(--white);padding:14px 32px;border-radius:50px;border:2px solid rgba(255,255,255,0.4);background:rgba(255,255,255,0.08);backdrop-filter:blur(4px);transition:all 0.3s}
+.btn-services:hover{background:rgba(255,255,255,0.15);border-color:var(--white)}
+.btn-devis-hero{display:inline-flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif;font-size:0.95rem;font-weight:800;color:var(--dark);padding:14px 36px;border-radius:50px;background:var(--gold);text-transform:uppercase;letter-spacing:1px;transition:all 0.3s;box-shadow:0 4px 20px rgba(201,168,76,0.4)}
+.btn-devis-hero:hover{background:var(--orange-hover);transform:translateY(-2px);box-shadow:0 6px 28px rgba(201,168,76,0.5)}
+
+/* ===== ESTIMATOR WIDGET ===== */
+.estimator-widget{background:var(--white);border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,0.2);overflow:hidden;max-width:420px;width:100%;margin:0 auto}
+.estimator-header{background:var(--orange);padding:24px 28px;text-align:center;color:var(--white)}
+.estimator-header h3{font-size:1.25rem;font-weight:800;margin-bottom:6px}
+.estimator-header p{font-size:0.88rem;opacity:0.9}
+.estimator-badge{display:inline-block;background:rgba(255,255,255,0.2);border-radius:50px;padding:8px 20px;margin-top:12px;font-size:0.82rem;font-weight:600}
+.estimator-badge .check{color:#22c55e}
+.estimator-body{padding:28px 24px}
+.estimator-body h4{font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:800;text-align:center;margin-bottom:20px;color:var(--text)}
+.est-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.est-option{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 12px;border:2px solid #e8e8e8;border-radius:12px;cursor:pointer;transition:all 0.25s;background:var(--white);text-align:center}
+.est-option:hover{border-color:var(--orange);background:rgba(255,140,0,0.03)}
+.est-option.selected{border-color:var(--orange);box-shadow:0 0 0 2px rgba(255,140,0,0.2);background:rgba(255,140,0,0.04)}
+.est-option .est-icon{font-size:2.2rem}
+.est-option .est-label{font-family:'Montserrat',sans-serif;font-size:0.82rem;font-weight:700;color:var(--text);line-height:1.3}
+.est-back{display:block;margin:20px auto 0;background:var(--gray);color:var(--white);border:none;padding:10px 28px;border-radius:50px;font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:700;cursor:pointer;transition:0.3s}
+.est-back:hover{background:#555}
+.est-step{display:none}
+.est-step.active{display:block}
+.est-progress{height:4px;background:#e8e8e8;margin:0 24px}
+.est-progress-bar{height:100%;background:var(--orange);transition:width 0.4s ease;border-radius:4px}
+
+/* ===== BEFORE/AFTER SLIDER ===== */
+.ba-section{padding:80px 20px;background:var(--white)}
+.ba-section .section-inner{max-width:900px;margin:0 auto}
+.ba-container{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;cursor:ew-resize;-webkit-user-select:none;user-select:none;box-shadow:var(--shadow-lg)}
+.ba-before,.ba-after{position:absolute;inset:0}
+.ba-before{z-index:1}
+.ba-after{z-index:2;clip-path:inset(0 50% 0 0)}
+.ba-before img,.ba-after img{width:100%;height:100%;object-fit:cover;display:block}
+.ba-before .ba-label,.ba-after .ba-label{position:absolute;bottom:20px;padding:8px 20px;border-radius:8px;font-family:'Montserrat',sans-serif;font-size:0.8rem;font-weight:700;color:var(--white);letter-spacing:1px;text-transform:uppercase}
+.ba-before .ba-label{left:20px;background:rgba(0,0,0,0.6)}
+.ba-after .ba-label{right:20px;background:rgba(0,0,0,0.6)}
+.ba-before .ba-icon,.ba-after .ba-icon{font-size:5rem;opacity:0.25}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;z-index:3;width:4px;background:var(--white);transform:translateX(-50%);box-shadow:0 0 10px rgba(0,0,0,0.3)}
+.ba-handle::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;background:var(--white);border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,0.3)}
+.ba-handle::after{content:'◄ ►';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:0.65rem;color:var(--text);white-space:nowrap;letter-spacing:2px}
+
+/* ===== SECTION COMMON ===== */
+.section-tag{display:inline-block;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;color:var(--orange);letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+.section-title{font-family:'Montserrat',sans-serif;font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--text);line-height:1.25;margin-bottom:16px}
+.section-subtitle{font-size:1rem;color:var(--text-light);max-width:650px;line-height:1.7;margin-bottom:40px}
+.section-inner{max-width:1200px;margin:0 auto}
+
+/* ===== WHY CHOOSE US ===== */
+.why-section{padding:80px 20px;background:var(--bg)}
+.why-intro{font-size:1rem;color:var(--text);line-height:1.8;max-width:800px;margin-bottom:28px}
+.checkmarks{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:40px}
+@media(min-width:768px){.checkmarks{grid-template-columns:1fr 1fr}}
+.checkmark-item{display:flex;align-items:center;gap:10px;font-size:0.95rem;color:var(--text);font-weight:500}
+.checkmark-item .ck{color:var(--green);font-size:1.1rem;flex-shrink:0}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:40px}
+.feature-card{background:var(--white);border-radius:12px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,0.06);border:1px solid #eee;transition:all 0.3s;text-align:center}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature-card .f-icon{font-size:2rem;margin-bottom:12px}
+.feature-card h3{font-size:0.95rem;font-weight:800;margin-bottom:6px;color:var(--text)}
+.feature-card p{font-size:0.85rem;color:var(--text-light);line-height:1.5}
+
+/* ===== DISTINCTION ===== */
+.distinction{padding:60px 20px;background:var(--dark);color:var(--white);text-align:center}
+.distinction h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;margin-bottom:8px}
+.distinction .sub{color:rgba(255,255,255,0.6);font-size:0.95rem;margin-bottom:32px}
+.distinction-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-bottom:32px}
+.distinction-item{display:flex;align-items:center;gap:8px;font-size:0.9rem;font-weight:600}
+.distinction-item .d-icon{font-size:1.3rem}
+.distinction .btn-devis{display:inline-block;background:var(--orange);color:var(--white);padding:14px 36px;border-radius:50px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:0.95rem;transition:0.3s}
+.distinction .btn-devis:hover{background:var(--orange-hover)}
+
+/* ===== SERVICES ===== */
+.services-section{padding:80px 20px;background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.service-card{border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,0.08);border:1px solid #eee;transition:all 0.3s;cursor:pointer;background:var(--white)}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.service-img{height:200px;position:relative;overflow:hidden}
+.service-img-bg{width:100%;height:100%;transition:transform 0.5s;position:relative;background:#e0e0e0}
+.service-card:hover .service-img-bg{transform:scale(1.08)}
+.service-img-bg img{width:100%;height:100%;object-fit:cover;display:block}
+.service-img .service-label{position:absolute;top:14px;left:14px;background:var(--orange);color:var(--white);padding:4px 14px;border-radius:6px;font-family:'Montserrat',sans-serif;font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.service-img .service-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:3.5rem;opacity:0.3}
+.service-body{padding:20px}
+.service-body h3{font-size:1rem;font-weight:800;color:var(--text);margin-bottom:8px}
+.service-body p{font-size:0.88rem;color:var(--text-light);line-height:1.6;margin-bottom:14px}
+.service-link{font-family:'Montserrat',sans-serif;font-size:0.82rem;font-weight:700;color:var(--orange);display:inline-flex;align-items:center;gap:6px;transition:0.3s}
+.service-link:hover{gap:10px}
+
+/* ===== SERVICE MODAL ===== */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:2000;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-overlay.open{display:flex}
+.modal{background:var(--white);border-radius:16px;max-width:600px;width:100%;max-height:90vh;overflow-y:auto;position:relative}
+.modal-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,0.08);display:flex;align-items:center;justify-content:center;font-size:1.2rem;cursor:pointer;z-index:10;transition:0.3s}
+.modal-close:hover{background:rgba(0,0,0,0.15)}
+.modal-banner{padding:16px 20px;background:var(--orange);color:var(--white);font-size:0.78rem;font-weight:600;text-align:center;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.modal-banner span{display:inline-flex;align-items:center;gap:4px}
+.modal-img{height:200px;position:relative}
+.modal-body{padding:28px}
+.modal-body h2{font-size:1.3rem;font-weight:800;margin-bottom:12px}
+.modal-body .modal-desc{font-size:0.92rem;color:var(--text-light);line-height:1.7;margin-bottom:24px}
+.modal-form-title{font-size:1.1rem;font-weight:800;margin-bottom:4px;color:var(--text)}
+.modal-form-sub{font-size:0.85rem;color:var(--text-light);margin-bottom:20px}
+.modal-form .form-group{margin-bottom:14px}
+.modal-form .form-label{display:block;font-size:0.82rem;font-weight:600;margin-bottom:6px;color:var(--text)}
+.modal-form .form-input,.modal-form .form-select,.modal-form .form-textarea{width:100%;padding:12px 16px;border:1.5px solid #ddd;border-radius:10px;font-size:0.92rem;font-family:inherit;transition:0.3s;outline:none;background:var(--white)}
+.modal-form .form-input:focus,.modal-form .form-select:focus,.modal-form .form-textarea:focus{border-color:var(--orange)}
+.modal-form .form-textarea{min-height:80px;resize:vertical}
+.modal-form .modal-btns{display:flex;gap:12px;margin-top:16px}
+.modal-form .btn-back{flex:0 0 auto;padding:12px 24px;border-radius:50px;background:#6c757d;color:var(--white);font-weight:700;font-size:0.88rem;transition:0.3s}
+.modal-form .btn-submit-modal{flex:1;padding:12px 24px;border-radius:50px;background:var(--orange);color:var(--white);font-weight:700;font-size:0.88rem;transition:0.3s}
+.modal-form .btn-submit-modal:hover{background:var(--orange-hover)}
+
+/* ===== MAP SECTION ===== */
+.map-section{padding:80px 20px;background:var(--bg)}
+.map-header{margin-bottom:32px}
+.map-header h2{font-size:clamp(1.4rem,3vw,1.8rem);font-weight:800}
+.map-header .sub{color:var(--text-light);margin-top:4px}
+.map-content{display:grid;grid-template-columns:1fr;gap:32px}
+@media(min-width:900px){.map-content{grid-template-columns:1fr 1fr}}
+.map-visual{position:relative;aspect-ratio:1;max-width:450px;width:100%;margin:0 auto;background:linear-gradient(135deg,#e8f4f8,#d4e8e0);border-radius:20px;overflow:hidden}
+.map-circle-outer{position:absolute;inset:10%;border-radius:50%;border:2px dashed rgba(255,140,0,0.25);animation:mapPulse 3s infinite}
+.map-circle-inner{position:absolute;inset:30%;border-radius:50%;background:rgba(255,140,0,0.06);border:2px solid rgba(255,140,0,0.15)}
+.map-pin{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:20px;height:20px;background:var(--orange);border-radius:50%;box-shadow:0 0 0 6px rgba(255,140,0,0.2),0 0 0 14px rgba(255,140,0,0.08)}
+.map-pin::after{content:'Fontainebleau';position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);font-size:0.78rem;font-weight:800;color:var(--orange);white-space:nowrap;font-family:'Montserrat',sans-serif}
+.map-city-label{position:absolute;font-size:0.68rem;font-weight:600;color:var(--text-light);white-space:nowrap;font-family:'Montserrat',sans-serif}
+@keyframes mapPulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.cities-title{font-size:1rem;font-weight:800;margin-bottom:16px;color:var(--text)}
+.city-tags{display:flex;flex-wrap:wrap;gap:10px}
+.city-tag{background:var(--white);border:1.5px solid #e0e0e0;padding:10px 18px;border-radius:50px;font-size:0.85rem;font-weight:600;color:var(--text);cursor:pointer;transition:0.3s;font-family:'Montserrat',sans-serif}
+.city-tag:hover{border-color:var(--orange);color:var(--orange);background:rgba(255,140,0,0.04)}
+
+/* ===== REVIEWS ===== */
+.reviews-section{padding:80px 20px;background:var(--white)}
+.reviews-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:40px}
+.review-score-badge{display:flex;align-items:center;gap:8px;background:var(--bg);padding:8px 16px;border-radius:50px;font-weight:700;font-size:0.9rem}
+.review-stars{color:#FBBF24;letter-spacing:1px}
+.reviews-grid{columns:1;gap:18px}
+@media(min-width:640px){.reviews-grid{columns:2}}
+@media(min-width:1024px){.reviews-grid{columns:3}}
+.review-card{break-inside:avoid;background:var(--white);border:1px solid #eee;border-radius:12px;padding:22px;margin-bottom:18px;box-shadow:0 1px 6px rgba(0,0,0,0.04);transition:0.3s}
+.review-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.review-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.review-google{width:24px;height:24px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.review-google img{width:20px;height:20px}
+.review-google-letter{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#4285F4 25%,#34A853 25%,#34A853 50%,#FBBC05 50%,#FBBC05 75%,#EA4335 75%);display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:800;font-size:0.8rem}
+.review-stars-sm{color:#FBBF24;font-size:0.85rem;letter-spacing:1px}
+.review-text{font-size:0.9rem;color:var(--text);line-height:1.65;margin-bottom:14px}
+.review-author{font-family:'Montserrat',sans-serif;font-size:0.85rem;font-weight:700;color:var(--text)}
+.review-date{font-size:0.78rem;color:var(--text-light);margin-top:2px}
+
+/* ===== GALLERY ===== */
+.gallery-section{padding:80px 20px;background:var(--bg)}
+.gallery-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:32px}
+.gallery-nav{display:flex;gap:10px}
+.gallery-btn{width:44px;height:44px;border-radius:50%;border:2px solid #ddd;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--text);transition:0.3s;background:var(--white)}
+.gallery-btn:hover{border-color:var(--orange);color:var(--orange)}
+.gallery-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px}
+.gallery-track::-webkit-scrollbar{display:none}
+.gallery-item{flex:0 0 300px;scroll-snap-align:start;aspect-ratio:4/3;border-radius:12px;overflow:hidden;position:relative;cursor:pointer;transition:0.3s;box-shadow:0 2px 10px rgba(0,0,0,0.08)}
+.gallery-item:hover{transform:scale(1.03);box-shadow:var(--shadow)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery-label{position:absolute;bottom:14px;left:14px;background:rgba(0,0,0,0.6);backdrop-filter:blur(6px);color:var(--white);padding:6px 14px;border-radius:8px;font-size:0.78rem;font-weight:600}
+.gallery-counter{position:absolute;top:14px;right:14px;background:rgba(0,0,0,0.5);color:var(--white);padding:4px 12px;border-radius:20px;font-size:0.72rem;font-weight:700}
+
+/* ===== FAQ ===== */
+.faq-section{padding:80px 20px;background:var(--white)}
+.faq-list{max-width:800px;margin:0 auto}
+.faq-item{border:1px solid #eee;border-radius:12px;margin-bottom:12px;overflow:hidden;transition:0.3s}
+.faq-item:hover{border-color:#ddd}
+.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;padding:20px 24px;font-family:'Montserrat',sans-serif;font-size:0.95rem;font-weight:700;color:var(--text);text-align:left;cursor:pointer;gap:16px;background:var(--white);transition:0.3s}
+.faq-question:hover{color:var(--orange)}
+.faq-chevron{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:0.8rem;transition:0.3s;color:var(--text-light)}
+.faq-item.open .faq-chevron{transform:rotate(180deg);background:var(--orange);color:var(--white)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.faq-answer-inner{padding:0 24px 20px;font-size:0.92rem;color:var(--text-light);line-height:1.7}
+
+/* ===== CONTACT FORM ===== */
+.contact-section{padding:80px 20px;background:var(--bg)}
+.contact-form-card{max-width:600px;margin:0 auto;background:var(--white);border-radius:16px;padding:40px;box-shadow:var(--shadow)}
+@media(max-width:640px){.contact-form-card{padding:28px 20px}}
+.form-group{margin-bottom:18px}
+.form-label{display:block;font-family:'Montserrat',sans-serif;font-size:0.82rem;font-weight:700;color:var(--text);margin-bottom:6px}
+.form-input,.form-select,.form-textarea{width:100%;padding:13px 16px;border:1.5px solid #ddd;border-radius:10px;font-size:0.92rem;font-family:inherit;transition:0.3s;outline:none;background:var(--white)}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,140,0,0.08)}
+.form-input.error,.form-select.error,.form-textarea.error{border-color:var(--red)}
+.form-textarea{min-height:100px;resize:vertical}
+.form-error{font-size:0.78rem;color:var(--red);margin-top:4px;display:none}
+.form-error.visible{display:block}
+.form-checkbox{display:flex;align-items:flex-start;gap:10px;margin-bottom:20px;cursor:pointer}
+.form-checkbox input{margin-top:3px;accent-color:var(--orange);width:18px;height:18px;flex-shrink:0}
+.form-checkbox span{font-size:0.85rem;color:var(--text-light)}
+.btn-submit{width:100%;padding:14px;font-family:'Montserrat',sans-serif;font-size:0.95rem;font-weight:800;color:var(--white);background:var(--orange);border:none;border-radius:10px;cursor:pointer;transition:0.3s}
+.btn-submit:hover{background:var(--orange-hover)}
+.form-success{display:none;text-align:center;padding:20px;background:rgba(40,167,69,0.08);border:1px solid rgba(40,167,69,0.2);border-radius:10px;color:var(--green);font-weight:600;margin-top:16px}
+.form-success.visible{display:block}
+
+/* ===== FOOTER ===== */
+.footer{background:var(--dark);padding:60px 20px 28px;color:rgba(255,255,255,0.6)}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-top{margin-bottom:40px}
+.footer-top h3{font-size:1.1rem;font-weight:800;color:var(--white);margin-bottom:8px}
+.footer-top p{font-size:0.88rem;line-height:1.7;max-width:500px}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:32px;margin-bottom:40px}
+@media(min-width:768px){.footer-grid{grid-template-columns:repeat(3,1fr)}}
+.footer h4{font-family:'Montserrat',sans-serif;font-size:0.78rem;font-weight:700;color:var(--white);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+.footer ul li{margin-bottom:8px}
+.footer ul li a{font-size:0.85rem;transition:0.3s}
+.footer ul li a:hover{color:var(--orange)}
+.footer-contact-item{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:0.85rem}
+.footer-contact-item .ic{width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-size:0.85rem;flex-shrink:0}
+.footer-bar{border-top:1px solid rgba(255,255,255,0.06);padding-top:20px;font-size:0.78rem;color:rgba(255,255,255,0.3);text-align:center}
+
+/* ===== FLOATING CONTACT WIDGET ===== */
+.floating-widget{position:fixed;bottom:24px;right:24px;z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.float-btn{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--white);box-shadow:0 4px 16px rgba(0,0,0,0.2);transition:all 0.3s;cursor:pointer;border:none}
+.float-btn:hover{transform:scale(1.1)}
+.float-btn.chat{background:var(--dark);animation:chatPulse 2s infinite}
+@keyframes chatPulse{0%,100%{box-shadow:0 4px 16px rgba(27,42,74,0.3)}50%{box-shadow:0 4px 24px rgba(27,42,74,0.6),0 0 0 8px rgba(27,42,74,0.1)}}
+.float-expanded{display:none;flex-direction:column;gap:10px;align-items:flex-end;margin-bottom:4px}
+.float-expanded.open{display:flex}
+.float-expanded .float-btn{width:48px;height:48px;font-size:1.2rem;animation:none}
+.float-expanded .float-btn.phone-f{background:var(--dark)}
+.float-expanded .float-btn.whatsapp-f{background:#25D366}
+.float-expanded .float-btn.email-f{background:var(--blue)}
+
+/* ===== COOKIE BANNER ===== */
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:var(--white);box-shadow:0 -4px 20px rgba(0,0,0,0.1);z-index:1500;padding:24px;display:none;border-top:1px solid #eee}
+.cookie-banner.show{display:block}
+.cookie-inner{max-width:1000px;margin:0 auto}
+.cookie-banner h4{font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:var(--text);margin-bottom:8px}
+.cookie-banner p{font-size:0.85rem;color:var(--text-light);line-height:1.7;margin-bottom:20px}
+.cookie-banner p strong{color:var(--text);font-weight:700}
+.cookie-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cookie-btn{padding:10px 24px;border-radius:8px;font-family:'Montserrat',sans-serif;font-size:0.85rem;font-weight:700;cursor:pointer;transition:0.3s;border:1.5px solid transparent}
+.cookie-btn.accept{background:var(--dark);color:var(--white)}
+.cookie-btn.accept:hover{background:#152240}
+.cookie-btn.reject{background:var(--white);color:var(--text);border-color:#ddd}
+.cookie-btn.reject:hover{background:var(--bg)}
+.cookie-btn.customize{background:var(--white);color:var(--text);border-color:#ddd}
+.cookie-btn.customize:hover{background:var(--bg)}
+.cookie-brand{margin-top:12px;font-size:0.72rem;color:var(--text-light)}
+
+/* ===== ANIMATIONS ===== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+/* ===== MOBILE BOTTOM NAV ===== */
+.bottom-nav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:1100;background:#1e1e2e;padding:8px 0 env(safe-area-inset-bottom,8px);box-shadow:0 -4px 20px rgba(0,0,0,0.25);border-radius:20px 20px 0 0}
+.bottom-nav-inner{display:flex;justify-content:space-around;align-items:center;max-width:500px;margin:0 auto}
+.bottom-nav-item{display:flex;flex-direction:column;align-items:center;gap:4px;color:rgba(255,255,255,0.7);font-family:'Montserrat',sans-serif;font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;text-decoration:none;transition:0.3s;padding:4px 8px;position:relative}
+.bottom-nav-item:hover,.bottom-nav-item:active{color:var(--white)}
+.bottom-nav-item .bn-icon{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;transition:0.3s}
+.bottom-nav-item .bn-icon.orange{background:var(--gold);color:var(--dark)}
+.bottom-nav-item .bn-icon.google{background:var(--white);border-radius:50%;position:relative}
+.bottom-nav-item .bn-icon.google::after{content:'G';position:absolute;font-weight:900;font-size:1.1rem;color:#4285F4}
+.bottom-nav-item .bn-icon.services-ic{background:var(--dark);color:var(--gold)}
+.bottom-nav-item .bn-icon.whatsapp-ic{background:#25D366;color:var(--white)}
+.bottom-nav-item .bn-badge{position:absolute;top:-2px;right:0;background:var(--red);color:var(--white);font-size:0.6rem;padding:2px 6px;border-radius:10px;font-weight:800;white-space:nowrap}
+.bottom-nav-item .bn-badge.star{background:var(--white);color:var(--text)}
+
+/* ===== ESTIMATION BUTTON (mobile hero) ===== */
+.btn-estimation-mobile{display:none;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 24px;border-radius:50px;background:var(--gold);color:var(--dark);font-family:'Montserrat',sans-serif;font-size:0.95rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(201,168,76,0.3);margin-top:20px;transition:0.3s}
+.btn-estimation-mobile:hover{background:var(--gold-light);transform:translateY(-1px)}
+.btn-estimation-mobile .calc-icon{font-size:1.3rem}
+
+/* ===== ESTIMATOR POPUP (mobile) ===== */
+.estimator-popup-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:2000;align-items:flex-end;justify-content:center}
+.estimator-popup-overlay.open{display:flex}
+.estimator-popup{width:100%;max-width:500px;max-height:90vh;overflow-y:auto;border-radius:20px 20px 0 0;animation:slideUp 0.35s ease}
+@keyframes slideUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.estimator-popup .estimator-close{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--white);cursor:pointer;z-index:10;border:none}
+
+@media(max-width:768px){
+  .hero-content{gap:24px;padding:40px 16px}
+  .estimator-widget{display:none}
+  .btn-estimation-mobile{display:flex}
+  .services-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr 1fr}
+  .floating-widget{bottom:80px;right:16px}
+  .bottom-nav{display:flex !important}
+  body{padding-bottom:70px}
+  .hero-btns{justify-content:center}
+  .hero-text{text-align:center}
+  .hero-desc{margin-left:auto;margin-right:auto}
+  .cookie-banner{bottom:70px}
+  .btn-services,.btn-devis-hero{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-img"><img src="logo-fp.png" alt="FP Couvreur"></div>
+    </div>
+    <div class="location-badge">📍 Seine-et-Marne (77) &amp; alentours — rayon 50 km</div>
+    <nav class="nav-links">
+      <a href="#accueil">Accueil</a>
+      <a href="#services">Services</a>
+      <a href="#realisations">Nos Realisations</a>
+      <a href="#avis">Avis</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-right">
+      <a href="tel:0164141862" class="btn-phone-header">
+        <span class="phone-icon">📞</span>
+        <span style="display:flex;flex-direction:column;line-height:1.2">
+          <span class="label">Mobile</span>
+          <span class="number">01 64 14 18 62</span>
+        </span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#accueil" onclick="closeMobile()">Accueil</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#realisations" onclick="closeMobile()">Nos Realisations</a>
+  <a href="#avis" onclick="closeMobile()">Avis</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#contact" class="mobile-cta" onclick="closeMobile()">Devis gratuit en ligne</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-tag">Qualite &amp; Savoir-Faire Artisanal</div>
+      <h1>FP COUVREUR - EXPERT TOITURE SEINE-ET-MARNE (77)</h1>
+      <p class="hero-desc"><strong>Refection complete de toiture</strong>, <strong>Urgence reparation de fuite</strong>, <strong>Nettoyage de toiture</strong>, <strong>Renovation de toiture</strong>, <strong>Installation de toiture neuve</strong> en Seine-et-Marne (77).<br><span class="hero-highlight">Reponse en moins d'une heure</span>, intervention rapide - Rayon 50 km.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn-services">Nos Services</a>
+        <a href="#contact" class="btn-devis-hero">Devis Gratuit</a>
+      </div>
+      <button class="btn-estimation-mobile" onclick="openEstimatorPopup()">
+        <span class="calc-icon">🧮</span> FAITES VOTRE ESTIMATION
+      </button>
+    </div>
+    <!-- ESTIMATOR WIDGET -->
+    <div class="estimator-widget">
+      <div class="estimator-header">
+        <h3>Quel est le prix d'un couvreur en Seine-et-Marne ?</h3>
+        <p>Estimation personnalisee basee sur les tarifs locaux du Seine-et-Marne (77)</p>
+        <div class="estimator-badge"><span class="check">✅</span> Reponse immediate &middot; Tarifs actuels &middot; Sans demarcharge</div>
+      </div>
+      <div class="est-progress"><div class="est-progress-bar" id="estProgress" style="width:25%"></div></div>
+      <div class="estimator-body">
+        <!-- Step 1: Type de travaux -->
+        <div class="est-step active" id="estStep1">
+          <h4>Quel type de travaux souhaitez-vous ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🏗️</span><span class="est-label">Refection complete de toiture</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🚨</span><span class="est-label">Urgence reparation de fuite</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">💧</span><span class="est-label">Nettoyage de toiture</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🔧</span><span class="est-label">Renovation de toiture</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🏠</span><span class="est-label">Installation de toiture neuve</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🌿</span><span class="est-label">Demoussage toiture</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🔩</span><span class="est-label">Pose de gouttieres</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">⚙️</span><span class="est-label">Zingueur</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">🛡️</span><span class="est-label">Etancheite</span></div>
+            <div class="est-option" onclick="estSelect(this,1)"><span class="est-icon">❄️</span><span class="est-label">Isolation toiture</span></div>
+          </div>
+        </div>
+        <!-- Step 2: Type de logement -->
+        <div class="est-step" id="estStep2">
+          <h4>Quel type de logement ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelect(this,2)"><span class="est-icon">🏡</span><span class="est-label">Maison individuelle</span></div>
+            <div class="est-option" onclick="estSelect(this,2)"><span class="est-icon">🏢</span><span class="est-label">Appartement / Copropriete</span></div>
+            <div class="est-option" onclick="estSelect(this,2)"><span class="est-icon">🏪</span><span class="est-label">Local commercial</span></div>
+            <div class="est-option" onclick="estSelect(this,2)"><span class="est-icon">🏭</span><span class="est-label">Batiment industriel</span></div>
+          </div>
+          <button class="est-back" onclick="estBack(1)">&larr; Retour</button>
+        </div>
+        <!-- Step 3: Surface -->
+        <div class="est-step" id="estStep3">
+          <h4>Surface de toiture a traiter ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelect(this,3)"><span class="est-icon">📏</span><span class="est-label">Moins de 50 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelect(this,3)"><span class="est-icon">📐</span><span class="est-label">50 a 100 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelect(this,3)"><span class="est-icon">📊</span><span class="est-label">100 a 200 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelect(this,3)"><span class="est-icon">📈</span><span class="est-label">Plus de 200 m&sup2;</span></div>
+          </div>
+          <button class="est-back" onclick="estBack(2)">&larr; Retour</button>
+        </div>
+        <!-- Step 4: Localisation -->
+        <div class="est-step" id="estStep4">
+          <h4>Localisation dans le Seine-et-Marne (77) ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Fontainebleau</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Melun</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Nemours</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏰</span><span class="est-label">Avon</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏛️</span><span class="est-label">Meaux</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Montereau</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🌳</span><span class="est-label">Moret-sur-Loing</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Savigny-le-Temple</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Senart</span></div>
+            <div class="est-option" onclick="estSelect(this,4)"><span class="est-icon">📍</span><span class="est-label">Autre commune de Seine-et-Marne</span></div>
+          </div>
+          <button class="est-back" onclick="estBack(3)">&larr; Retour</button>
+        </div>
+        <!-- Step 5: Contact -->
+        <div class="est-step" id="estStep5">
+          <h4>Recevez votre estimation gratuite</h4>
+          <p style="text-align:center;font-size:0.88rem;color:var(--text-light);margin-bottom:20px">Remplissez vos coordonnees pour recevoir votre estimation personnalisee.</p>
+          <div class="form-group"><input class="form-input" type="text" placeholder="Nom complet *"></div>
+          <div class="form-group"><input class="form-input" type="tel" placeholder="Telephone *"></div>
+          <div class="form-group"><input class="form-input" type="email" placeholder="Email *"></div>
+          <button class="btn-submit" style="border-radius:50px" onclick="alert('Merci ! Nous vous recontactons rapidement.')">Recevoir mon estimation</button>
+          <button class="est-back" onclick="estBack(4)">&larr; Retour</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE/AFTER -->
+<section class="ba-section">
+  <div class="section-inner">
+    <div class="ba-container" id="baSlider">
+      <div class="ba-before"><img src="couvreur-fontainebleau-23.JPEG" alt="Avant"><span class="ba-label">Avant</span></div>
+      <div class="ba-after" id="baAfter"><img src="couvreur-fontainebleau-77-fp-couverture-00017.jpeg" alt="Apres"><span class="ba-label">Apres</span></div>
+      <div class="ba-handle" id="baHandle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section reveal">
+  <div class="section-inner">
+    <h2 class="section-title">Pourquoi Choisir FP Couvreur en Seine-et-Marne ?</h2>
+    <p class="why-intro">Trouver un couvreur qualifie dans le Seine-et-Marne (77) peut s'averer complexe. Entre les tarifications opaques et les prestations non garanties, difficile de faire le bon choix pour vos travaux de toiture !</p>
+    <p class="why-intro" style="margin-bottom:24px">Faire appel a FP Couvreur, c'est opter pour un partenaire fiable qui vous offre des garanties concretes :</p>
+    <div class="checkmarks">
+      <div class="checkmark-item"><span class="ck">✅</span><span>Couverture decennale pour chaque chantier realise</span></div>
+      <div class="checkmark-item"><span class="ck">✅</span><span>Disponible 24h/24 et 7j/7</span></div>
+      <div class="checkmark-item"><span class="ck">✅</span><span>Reponse en moins d'une heure</span></div>
+      <div class="checkmark-item"><span class="ck">✅</span><span>Mobilite optimale rayon 50 km en Seine-et-Marne</span></div>
+      <div class="checkmark-item"><span class="ck">✅</span><span>Artisans formes aux techniques traditionnelles et modernes</span></div>
+      <div class="checkmark-item"><span class="ck">✅</span><span>Estimation offerte sans obligation de votre part</span></div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card"><div class="f-icon">🛡️</div><h3>Garantie Decennale</h3><p>Tous nos chantiers sont couverts</p></div>
+      <div class="feature-card"><div class="f-icon">💰</div><h3>Estimation offerte</h3><p>Sans engagement de votre part</p></div>
+      <div class="feature-card"><div class="f-icon">⚡</div><h3>Reponse Express</h3><p>Moins de 30 minutes</p></div>
+      <div class="feature-card"><div class="f-icon">✅</div><h3>Fournitures normees</h3><p>Tous materiaux certifies</p></div>
+      <div class="feature-card"><div class="f-icon">📍</div><h3>Implantation locale</h3><p>Societe implantee localement</p></div>
+      <div class="feature-card"><div class="f-icon">🕐</div><h3>Larges Horaires</h3><p>Lundi - Dim. 7h - 20h</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISTINCTION -->
+<section class="distinction">
+  <h2>CE QUI NOUS DISTINGUE</h2>
+  <p class="sub">Votre artisan couvreur de proximite en Seine-et-Marne (77)</p>
+  <div class="distinction-grid">
+    <div class="distinction-item"><span class="d-icon">🛡️</span> Assurance 10 ans</div>
+    <div class="distinction-item"><span class="d-icon">💰</span> Estimation offerte</div>
+    <div class="distinction-item"><span class="d-icon">⚡</span> Reponse en moins d'une heure</div>
+    <div class="distinction-item"><span class="d-icon">✅</span> Fournitures normees</div>
+    <div class="distinction-item"><span class="d-icon">📍</span> Societe implantee localement</div>
+  </div>
+  <a href="#contact" class="btn-devis">Demander un devis gratuit</a>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="section-inner reveal">
+    <div class="section-tag">Expertise</div>
+    <h2 class="section-title">Nos Prestations de Couverture en Seine-et-Marne</h2>
+    <p class="section-subtitle">Expert couvreur Seine-et-Marne (77) - Devis gratuit pour tous vos travaux de toiture</p>
+    <div class="services-grid">
+      <div class="service-card" onclick="openModal(0)">
+        <div class="service-img"><div class="service-img-bg"><img src="couvreur-fontainebleau-77-fp-couverture-00012.jpeg" alt="Refection complete de toiture"></div><span class="service-label">Refection</span></div>
+        <div class="service-body"><h3>Refection complete de toiture</h3><p>Refection complete de toiture professionnel en Seine-et-Marne (77). Devis gratuit.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(1)">
+        <div class="service-img"><div class="service-img-bg"><img src="metier-couvreur-1024x768 (1).png" alt="Urgence reparation de fuite"></div><span class="service-label">Urgence</span></div>
+        <div class="service-body"><h3>Urgence reparation de fuite</h3><p>Intervention d'urgence 24h/24 en moins d'une heure en Seine-et-Marne. Reparation immediate de fuite.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(2)">
+        <div class="service-img"><div class="service-img-bg"><img src="couvreur-fontainebleau-23.JPEG" alt="Nettoyage de toiture"></div><span class="service-label">Nettoyage</span></div>
+        <div class="service-body"><h3>Nettoyage de toiture</h3><p>Nettoyage professionnel haute pression de votre toiture. Elimination complete des salissures.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(3)">
+        <div class="service-img"><div class="service-img-bg"><img src="couvreur-fontainebleau-77-fp-couverture-00019.jpeg" alt="Renovation de toiture"></div><span class="service-label">Renovation</span></div>
+        <div class="service-body"><h3>Renovation de toiture</h3><p>Renovation complete de votre couverture par artisans qualifies. Materiaux haute qualite.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(4)">
+        <div class="service-img"><div class="service-img-bg"><img src="comment-devenir-couvreur-zingueur.jpg" alt="Installation de toiture neuve"></div><span class="service-label">Installation</span></div>
+        <div class="service-body"><h3>Installation de toiture neuve</h3><p>Pose de toiture neuve cle en main. Tous materiaux : tuiles, ardoises, zinc.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(5)">
+        <div class="service-img"><div class="service-img-bg"><img src="couvreur-fontainebleau-25.JPG" alt="Demoussage toiture"></div><span class="service-label">Demoussage</span></div>
+        <div class="service-body"><h3>Demoussage toiture</h3><p>Demoussage professionnel eliminant mousses et lichens. Traitement preventif longue duree.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(6)">
+        <div class="service-img"><div class="service-img-bg"><img src="comment-devenir-couvreur.jpg" alt="Pose de gouttieres"></div><span class="service-label">Pose</span></div>
+        <div class="service-body"><h3>Pose de gouttieres</h3><p>Installation complete de gouttieres zinc, alu ou PVC. Systeme d'evacuation sur mesure.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(7)">
+        <div class="service-img"><div class="service-img-bg"><img src="68de3c533ae37d153a0d2e33_Exosquelette couvreur intégré sur une toiture.webp" alt="Zingueur"></div><span class="service-label">Zingueur</span></div>
+        <div class="service-body"><h3>Zingueur</h3><p>Travaux de zinguerie par artisan specialise : noues, solins, faitages. Etancheite parfaite.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(8)">
+        <div class="service-img"><div class="service-img-bg"><img src="couvreur-fontainebleau-77-fp-couverture-00017.jpeg" alt="Etancheite"></div><span class="service-label">Etancheite</span></div>
+        <div class="service-body"><h3>Etancheite</h3><p>Traitement d'etancheite professionnel toiture-terrasse et toiture plate. Garantie 10 ans.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+      <div class="service-card" onclick="openModal(9)">
+        <div class="service-img"><div class="service-img-bg"><img src="isolation-combles-fintainebleau-4.jpg" alt="Isolation toiture"></div><span class="service-label">Isolation</span></div>
+        <div class="service-body"><h3>Isolation toiture</h3><p>Isolation thermique haute performance de combles et toiture. Economie 30% sur factures.</p><span class="service-link">EN SAVOIR PLUS &rarr;</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <div class="modal-banner">
+      <span>✅ Intervention rapide 7j/7</span>
+      <span>✅ Devis gratuit et sans engagement</span>
+      <span>✅ Garantie decennale incluse</span>
+    </div>
+    <div class="modal-img" id="modalImg" style="background:url('couvreur-fontainebleau-77-fp-couverture-00012.jpeg') center/cover no-repeat"></div>
+    <div class="modal-body">
+      <h2 id="modalTitle">Service</h2>
+      <p class="modal-desc" id="modalDesc">Description du service.</p>
+      <h3 class="modal-form-title">Demander un devis gratuit</h3>
+      <p class="modal-form-sub">Remplissez ce formulaire pour etre recontacte rapidement.</p>
+      <form class="modal-form" onsubmit="event.preventDefault();closeModal();alert('Merci ! Nous vous recontactons rapidement.')">
+        <div class="form-group"><input class="form-input" placeholder="Nom complet *" required></div>
+        <div class="form-group"><input class="form-input" type="tel" placeholder="Telephone *" required></div>
+        <div class="form-group"><input class="form-input" type="email" placeholder="Email *" required></div>
+        <div class="form-group"><textarea class="form-textarea" placeholder="Details (optionnel)"></textarea></div>
+        <div class="modal-btns">
+          <button type="button" class="btn-back" onclick="closeModal()">&larr; Retour</button>
+          <button type="submit" class="btn-submit-modal">Envoyer ma demande</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- MAP SECTION -->
+<section class="map-section reveal">
+  <div class="section-inner">
+    <div class="map-header">
+      <h2>🗺️ Nous intervenons localement, rapidement</h2>
+      <p class="sub">📍 Villes : Seine-et-Marne (77) &amp; alentours — rayon 50 km</p>
+    </div>
+    <div class="map-content">
+      <div class="map-visual">
+        <div class="map-circle-outer"></div>
+        <div class="map-circle-inner"></div>
+        <div class="map-pin"></div>
+        <span class="map-city-label" style="top:10%;left:50%;transform:translateX(-50%)">Meaux</span>
+        <span class="map-city-label" style="top:28%;right:10%">Senart</span>
+        <span class="map-city-label" style="top:50%;right:5%">Avon</span>
+        <span class="map-city-label" style="bottom:12%;right:15%">Provins</span>
+        <span class="map-city-label" style="bottom:5%;left:50%;transform:translateX(-50%)">Melun</span>
+        <span class="map-city-label" style="top:50%;left:5%">Moret-sur-Loing</span>
+        <span class="map-city-label" style="top:28%;left:10%">Montereau</span>
+      </div>
+      <div>
+        <p class="cities-title">Grandes villes du secteur :</p>
+        <div class="city-tags">
+          <span class="city-tag">Fontainebleau</span>
+          <span class="city-tag">Melun</span>
+          <span class="city-tag">Nemours</span>
+          <span class="city-tag">Avon</span>
+          <span class="city-tag">Meaux</span>
+          <span class="city-tag">Montereau</span>
+          <span class="city-tag">Moret-sur-Loing</span>
+          <span class="city-tag">Savigny-le-Temple</span>
+          <span class="city-tag">Senart</span>
+          <span class="city-tag">Provins</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="avis">
+  <div class="section-inner reveal">
+    <div class="reviews-title-row">
+      <h2 class="section-title" style="margin-bottom:0">Avis Clients</h2>
+      <a href="https://share.google/Q28vZCHDvpmqOIE0f" target="_blank" rel="noopener" class="review-score-badge" style="text-decoration:none">5.0 <span class="review-stars">★★★★★</span> <span style="font-weight:400;color:var(--text-light)">33 avis</span></a>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Intervention ultra rapide apres une fuite suite a un orage. L'equipe d'FP Couvreur est arrivee en moins d'une heure comme promis ! Reparation immediate et professionnelle a Fontainebleau. Je recommande vivement pour leur reactivite.</p>
+        <div class="review-author">Marie Dubois</div>
+        <div class="review-date">il y a 1 jour</div>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Refection complete de ma toiture en tuiles a Meaux. Travail impeccable, chantier propre, respect des delais. Les tarifs sont honnetes et l'equipe vraiment professionnelle. Tres satisfait du resultat.</p>
+        <div class="review-author">Jean-Marc Lefebvre</div>
+        <div class="review-date">il y a 2 jours</div>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Excellent service pour le nettoyage et demoussage de ma toiture a Melun. Avec le climat humide de Seine-et-Marne, les mousses s'installent vite. L'equipe a fait un travail remarquable avec traitement hydrofuge. Ma toiture est comme neuve !</p>
+        <div class="review-author">Sophie Martin</div>
+        <div class="review-date">il y a 3 jours</div>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Pose de gouttieres en zinc sur ma maison a Avon. Travail soigne, finitions parfaites. L'artisan zingueur est un vrai professionnel. Plus aucun probleme d'evacuation des eaux. Excellent rapport qualite-prix !</p>
+        <div class="review-author">Alexandre Petit</div>
+        <div class="review-date">il y a 4 jours</div>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Isolation de toiture avec FP Couvreur a Nemours. Grosse economie sur le chauffage cet hiver ! Chantier rapide et propre. L'equipe connait bien les specificites du climat de Seine-et-Marne. Je recommande a 100%.</p>
+        <div class="review-author">Isabelle Rousseau</div>
+        <div class="review-date">il y a 6 jours</div>
+      </div>
+      <div class="review-card">
+        <div class="review-top"><div class="review-google-letter">G</div><span class="review-stars-sm">★★★★★</span></div>
+        <p class="review-text">Renovation de toiture complete sur notre maison ancienne a Provins. Equipe serieuse, devis respecte, aucune mauvaise surprise. Travail de qualite avec des materiaux haut de gamme. Merci FP Couvreur !</p>
+        <div class="review-author">Francois Bernard</div>
+        <div class="review-date">il y a 1 semaine</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="realisations">
+  <div class="section-inner reveal">
+    <div class="gallery-header">
+      <div>
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title" style="margin-bottom:0">Nos Realisations</h2>
+      </div>
+      <div class="gallery-nav">
+        <button class="gallery-btn" id="galleryPrev" aria-label="Precedent">&larr;</button>
+        <button class="gallery-btn" id="galleryNext" aria-label="Suivant">&rarr;</button>
+      </div>
+    </div>
+    <div class="gallery-track" id="galleryTrack">
+      <div class="gallery-item"><img src="couvreur-fontainebleau-9.jpg" alt="Realisation 1"><span class="gallery-counter">1/10</span><span class="gallery-label">Chantier Fontainebleau</span></div>
+      <div class="gallery-item"><img src="couvreur-fontainebleau-77-fp-couverture-00008.jpeg" alt="Realisation 2"><span class="gallery-counter">2/10</span><span class="gallery-label">Renovation facade</span></div>
+      <div class="gallery-item"><img src="couvreur-fontainebleau-77-fp-couverture-00021.jpeg" alt="Realisation 3"><span class="gallery-counter">3/10</span><span class="gallery-label">Toiture ardoise</span></div>
+      <div class="gallery-item"><img src="couvreur-fontainebleau-77-fp-couverture-00031.jpeg" alt="Realisation 4"><span class="gallery-counter">4/10</span><span class="gallery-label">Refection en cours</span></div>
+      <div class="gallery-item"><img src="couvreur-fontainebleau-couverture-30.JPEG" alt="Realisation 5"><span class="gallery-counter">5/10</span><span class="gallery-label">Echafaudage chantier</span></div>
+      <div class="gallery-item"><img src="2022-06-24 (1).webp" alt="Realisation 6"><span class="gallery-counter">6/10</span><span class="gallery-label">Toiture ardoise prestige</span></div>
+      <div class="gallery-item"><img src="metier-couvreur-btp (1).jpg" alt="Realisation 7"><span class="gallery-counter">7/10</span><span class="gallery-label">Pose couverture</span></div>
+      <div class="gallery-item"><img src="materiel-couvreur.jpeg" alt="Realisation 8"><span class="gallery-counter">8/10</span><span class="gallery-label">Faitage tuiles</span></div>
+      <div class="gallery-item"><img src="9da704a5a58d97f5e3b3921f53de31ef5f0afa6c.jpg" alt="Realisation 9"><span class="gallery-counter">9/10</span><span class="gallery-label">Charpente et liteaux</span></div>
+      <div class="gallery-item"><img src="couvreur.webp" alt="Realisation 10"><span class="gallery-counter">10/10</span><span class="gallery-label">Construction charpente</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section reveal">
+  <div class="section-inner">
+    <div style="text-align:center;margin-bottom:12px">
+      <h2 class="section-title">Questions frequemment posees</h2>
+      <p class="section-subtitle" style="margin:0 auto 40px">Tout ce que vous devez savoir sur nos services de couverture</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">Comment choisir un bon artisan couvreur en Seine-et-Marne ?<span class="faq-chevron">▼</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Privilegiez un artisan local etabli, avec SIRET, assurances valides, avis clients verifiables et portfolio de realisations. Demandez toujours un devis detaille et une attestation decennale.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Quand faut-il faire appel a un couvreur ?<span class="faq-chevron">▼</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Des que vous constatez une fuite, des tuiles deplacees, de la mousse envahissante, ou pour un entretien preventif annuel qui prolonge la duree de vie de votre toiture.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Quel est votre delai d'intervention ?<span class="faq-chevron">▼</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">FP Couvreur intervient en urgence 24h/24 et 7j/7 dans un rayon de 50 km autour de Fontainebleau (Seine-et-Marne 77). Intervention garantie en moins d'une heure pour les urgences. Contactez-nous au 01 64 14 18 62.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Comment se deroule un chantier ?<span class="faq-chevron">▼</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Visite technique gratuite, devis detaille, validation du projet, securisation du chantier, realisation des travaux dans les regles de l'art, nettoyage complet. Un interlocuteur unique vous accompagne.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Quels materiaux utilisez-vous ?<span class="faq-chevron">▼</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Nous travaillons avec tous materiaux adaptes en Seine-et-Marne : tuiles terre cuite ou beton, ardoises naturelles, zinc, membranes EPDM. Tous nos materiaux respectent les normes DTU et sont garantis.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-form-card reveal">
+      <h2 class="section-title" style="text-align:center">Obtenir un devis</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label class="form-label">Nom *</label>
+          <input class="form-input" type="text" id="cName" required minlength="2">
+          <div class="form-error" id="cNameErr">Le nom doit contenir au moins 2 caracteres.</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Telephone *</label>
+          <input class="form-input" type="tel" id="cPhone" required>
+          <div class="form-error" id="cPhoneErr">Veuillez entrer un numero valide.</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email *</label>
+          <input class="form-input" type="email" id="cEmail" required>
+          <div class="form-error" id="cEmailErr">Veuillez entrer un email valide.</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" id="cMsg" required minlength="10"></textarea>
+          <div class="form-error" id="cMsgErr">Le message doit contenir au moins 10 caracteres.</div>
+        </div>
+        <label class="form-checkbox">
+          <input type="checkbox" id="cConsent" required>
+          <span>J'accepte d'etre recontacte(e)</span>
+        </label>
+        <button type="submit" class="btn-submit">Envoyer</button>
+      </form>
+      <div class="form-success" id="formSuccess">Merci, votre demande a bien ete envoyee. Nous vous recontacterons rapidement.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <h3>FP Couvreur &ndash; Expert Toiture Seine-et-Marne (77)</h3>
+      <p>Votre specialiste toiture de confiance en Seine-et-Marne (77). Excellence, reactivite et satisfaction garantie. Reponse en moins d'une heure.</p>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#">A Propos</a></li>
+          <li><a href="#services">Nos Services</a></li>
+          <li><a href="#avis">Avis Clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Refection complete de toiture</a></li>
+          <li><a href="#services">Urgence reparation de fuite</a></li>
+          <li><a href="#services">Nettoyage de toiture</a></li>
+          <li><a href="#services">Renovation de toiture</a></li>
+          <li><a href="#services">Installation de toiture neuve</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span class="ic">📞</span> 01 64 14 18 62</div>
+        <div class="footer-contact-item"><span class="ic">✉️</span> contact@fp-couvreur.fr</div>
+        <div class="footer-contact-item"><span class="ic">🕐</span> Disponible 24h/24 et 7j/7</div>
+      </div>
+    </div>
+    <div class="footer-bar">&copy; 2026 FP Couvreur - 19 rue Paul Seramy, 77300 Fontainebleau. Tous droits reserves. | Disponible 24h/24 et 7j/7</div>
+  </div>
+</footer>
+
+<!-- FLOATING WIDGET -->
+<div class="floating-widget" id="floatingWidget">
+  <div class="float-expanded" id="floatExpanded">
+    <a href="tel:0164141862" class="float-btn phone-f" title="Appeler">📞</a>
+    <a href="https://wa.me/33164141862" class="float-btn whatsapp-f" title="WhatsApp" target="_blank" rel="noopener">💬</a>
+    <a href="mailto:contact@fp-couvreur.fr" class="float-btn email-f" title="Email">✉️</a>
+  </div>
+  <button class="float-btn chat" id="floatToggle" title="Contact">💬</button>
+</div>
+
+<!-- COOKIE BANNER -->
+<div class="cookie-banner show" id="cookieBanner">
+  <div class="cookie-inner">
+    <h4>Nous respectons votre vie privee</h4>
+    <p>Les cookies nous aident a ameliorer votre experience, a fournir un contenu personnalise et a analyser le trafic. Vous pouvez choisir les cookies a autoriser en cliquant sur <strong>Personnaliser</strong>. Cliquez sur <strong>Tout accepter</strong> pour consentir ou sur <strong>Tout refuser</strong> pour decliner les cookies non essentiels.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn customize" onclick="closeCookie()">Personnaliser</button>
+      <button class="cookie-btn reject" onclick="closeCookie()">Tout refuser</button>
+      <button class="cookie-btn accept" onclick="closeCookie()">Tout accepter</button>
+    </div>
+    <div class="cookie-brand">Propulse par CookieAdmin</div>
+  </div>
+</div>
+
+<!-- ESTIMATOR POPUP (mobile) -->
+<div class="estimator-popup-overlay" id="estPopupOverlay" onclick="if(event.target===this)closeEstimatorPopup()">
+  <div class="estimator-popup">
+    <div class="estimator-widget" style="display:block;max-width:100%;border-radius:20px 20px 0 0;box-shadow:none">
+      <button class="estimator-close" onclick="closeEstimatorPopup()">&times;</button>
+      <div class="estimator-header">
+        <h3>Quel est le prix d'un couvreur en Seine-et-Marne ?</h3>
+        <p>Estimation personnalisee basee sur les tarifs locaux du Seine-et-Marne (77)</p>
+        <div class="estimator-badge"><span class="check">✅</span> Reponse immediate &middot; Tarifs actuels &middot; Sans demarcharge</div>
+      </div>
+      <div class="est-progress"><div class="est-progress-bar est-progress-bar-popup" style="width:25%"></div></div>
+      <div class="estimator-body">
+        <div class="est-step-popup active" data-step="1">
+          <h4>Quel type de travaux souhaitez-vous ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🏗️</span><span class="est-label">Refection complete de toiture</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🚨</span><span class="est-label">Urgence reparation de fuite</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">💧</span><span class="est-label">Nettoyage de toiture</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🔧</span><span class="est-label">Renovation de toiture</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🏠</span><span class="est-label">Installation de toiture neuve</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🌿</span><span class="est-label">Demoussage toiture</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🔩</span><span class="est-label">Pose de gouttieres</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">⚙️</span><span class="est-label">Zingueur</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">🛡️</span><span class="est-label">Etancheite</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,1)"><span class="est-icon">❄️</span><span class="est-label">Isolation toiture</span></div>
+          </div>
+        </div>
+        <div class="est-step-popup" data-step="2">
+          <h4>Quel type de logement ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelectPopup(this,2)"><span class="est-icon">🏡</span><span class="est-label">Maison individuelle</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,2)"><span class="est-icon">🏢</span><span class="est-label">Appartement / Copropriete</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,2)"><span class="est-icon">🏪</span><span class="est-label">Local commercial</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,2)"><span class="est-icon">🏭</span><span class="est-label">Batiment industriel</span></div>
+          </div>
+          <button class="est-back" onclick="estBackPopup(1)">&larr; Retour</button>
+        </div>
+        <div class="est-step-popup" data-step="3">
+          <h4>Surface de toiture a traiter ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelectPopup(this,3)"><span class="est-icon">📏</span><span class="est-label">Moins de 50 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,3)"><span class="est-icon">📐</span><span class="est-label">50 a 100 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,3)"><span class="est-icon">📊</span><span class="est-label">100 a 200 m&sup2;</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,3)"><span class="est-icon">📈</span><span class="est-label">Plus de 200 m&sup2;</span></div>
+          </div>
+          <button class="est-back" onclick="estBackPopup(2)">&larr; Retour</button>
+        </div>
+        <div class="est-step-popup" data-step="4">
+          <h4>Localisation dans le Seine-et-Marne (77) ?</h4>
+          <div class="est-grid">
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Fontainebleau</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Melun</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Nemours</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏰</span><span class="est-label">Avon</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏛️</span><span class="est-label">Meaux</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Montereau</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🌳</span><span class="est-label">Moret-sur-Loing</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Savigny-le-Temple</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">🏘️</span><span class="est-label">Senart</span></div>
+            <div class="est-option" onclick="estSelectPopup(this,4)"><span class="est-icon">📍</span><span class="est-label">Autre commune de Seine-et-Marne</span></div>
+          </div>
+          <button class="est-back" onclick="estBackPopup(3)">&larr; Retour</button>
+        </div>
+        <div class="est-step-popup" data-step="5">
+          <h4>Recevez votre estimation gratuite</h4>
+          <p style="text-align:center;font-size:0.88rem;color:var(--text-light);margin-bottom:20px">Remplissez vos coordonnees pour recevoir votre estimation personnalisee.</p>
+          <div class="form-group"><input class="form-input" type="text" placeholder="Nom complet *"></div>
+          <div class="form-group"><input class="form-input" type="tel" placeholder="Telephone *"></div>
+          <div class="form-group"><input class="form-input" type="email" placeholder="Email *"></div>
+          <button class="btn-submit" style="border-radius:50px" onclick="closeEstimatorPopup();alert('Merci ! Nous vous recontactons rapidement.')">Recevoir mon estimation</button>
+          <button class="est-back" onclick="estBackPopup(4)">&larr; Retour</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM NAV (mobile) -->
+<nav class="bottom-nav">
+  <div class="bottom-nav-inner">
+    <a class="bottom-nav-item" href="#" onclick="event.preventDefault();openEstimatorPopup()">
+      <span class="bn-icon orange">🧮</span>
+      <span>Estimateur</span>
+    </a>
+    <a class="bottom-nav-item" href="https://share.google/Q28vZCHDvpmqOIE0f" target="_blank" rel="noopener">
+      <span class="bn-badge star">⭐ 5.0 (33)</span>
+      <span class="bn-icon google"></span>
+      <span>Avis</span>
+    </a>
+    <a class="bottom-nav-item" href="#services">
+      <span class="bn-icon services-ic">💼</span>
+      <span>Services</span>
+    </a>
+    <a class="bottom-nav-item" href="https://wa.me/33164141862" target="_blank" rel="noopener">
+      <span class="bn-icon whatsapp-ic">💬</span>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</nav>
+
+<script>
+// ===== MOBILE MENU =====
+const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobileMenu');
+hamburger.addEventListener('click',()=>{hamburger.classList.toggle('active');mobileMenu.classList.toggle('open');document.body.style.overflow=mobileMenu.classList.contains('open')?'hidden':''});
+function closeMobile(){hamburger.classList.remove('active');mobileMenu.classList.remove('open');document.body.style.overflow=''}
+
+// ===== ESTIMATOR =====
+let currentStep=1;
+function estSelect(el,step){
+  el.parentElement.querySelectorAll('.est-option').forEach(o=>o.classList.remove('selected'));
+  el.classList.add('selected');
+  setTimeout(()=>{goToStep(step+1)},300);
+}
+function estBack(step){goToStep(step)}
+function goToStep(step){
+  currentStep=step;
+  document.querySelectorAll('.est-step').forEach(s=>s.classList.remove('active'));
+  const target=document.getElementById('estStep'+step);
+  if(target)target.classList.add('active');
+  document.getElementById('estProgress').style.width=(step/5*100)+'%';
+}
+
+// ===== BEFORE/AFTER =====
+const baSlider=document.getElementById('baSlider'),baAfter=document.getElementById('baAfter'),baHandle=document.getElementById('baHandle');
+let baDrag=false;
+function updateBA(x){const r=baSlider.getBoundingClientRect();let p=((x-r.left)/r.width)*100;p=Math.max(5,Math.min(95,p));baAfter.style.clipPath=`inset(0 ${100-p}% 0 0)`;baHandle.style.left=p+'%'}
+baSlider.addEventListener('mousedown',e=>{baDrag=true;updateBA(e.clientX)});
+document.addEventListener('mousemove',e=>{if(baDrag)updateBA(e.clientX)});
+document.addEventListener('mouseup',()=>baDrag=false);
+baSlider.addEventListener('touchstart',e=>{baDrag=true;updateBA(e.touches[0].clientX)},{passive:true});
+baSlider.addEventListener('touchmove',e=>{if(baDrag)updateBA(e.touches[0].clientX)},{passive:true});
+document.addEventListener('touchend',()=>baDrag=false);
+
+// ===== SERVICE MODAL =====
+const serviceImgs=['couvreur-fontainebleau-77-fp-couverture-00012.jpeg','metier-couvreur-1024x768 (1).png','couvreur-fontainebleau-23.JPEG','couvreur-fontainebleau-77-fp-couverture-00019.jpeg','comment-devenir-couvreur-zingueur.jpg','couvreur-fontainebleau-25.JPG','comment-devenir-couvreur.jpg','68de3c533ae37d153a0d2e33_Exosquelette couvreur intégré sur une toiture.webp','couvreur-fontainebleau-77-fp-couverture-00017.jpeg','isolation-combles-fintainebleau-4.jpg'];
+const services=[
+  {title:'Refection complete de toiture',desc:'Refection complete de toiture professionnel en Seine-et-Marne (77). Remplacement integral de votre couverture pour une protection durable et garantie. Devis gratuit.'},
+  {title:'Urgence reparation de fuite',desc:'Intervention d\'urgence 24h/24 en moins d\'une heure en Seine-et-Marne. Reparation immediate de fuite. Equipe reactive disponible jour et nuit.'},
+  {title:'Nettoyage de toiture',desc:'Nettoyage professionnel haute pression de votre toiture. Elimination complete des salissures et depots. Rendu impeccable garanti.'},
+  {title:'Renovation de toiture',desc:'Renovation complete de votre couverture par artisans qualifies. Materiaux haute qualite adaptes au climat de Seine-et-Marne. Garantie decennale sur tous travaux.'},
+  {title:'Installation de toiture neuve',desc:'Pose de toiture neuve cle en main. Tous materiaux : tuiles, ardoises, zinc. Installation selon normes DTU. Garantie 10 ans.'},
+  {title:'Demoussage toiture',desc:'Demoussage professionnel eliminant mousses et lichens. Traitement preventif longue duree inclus. Protege votre toiture durablement.'},
+  {title:'Pose de gouttieres',desc:'Installation complete de gouttieres zinc, alu ou PVC. Systeme d\'evacuation sur mesure. Protection optimale de vos facades.'},
+  {title:'Zingueur',desc:'Travaux de zinguerie par artisan specialise : noues, solins, faitages. Etancheite parfaite garantie. Zinc, cuivre, alu.'},
+  {title:'Etancheite',desc:'Traitement d\'etancheite professionnel toiture-terrasse et toiture plate. Membranes EPDM, bitume, resine. Garantie etancheite 10 ans.'},
+  {title:'Isolation toiture',desc:'Isolation thermique haute performance de combles et toiture. Economie 30% sur factures energetiques. Eligible aides MaPrimeRenov\'.'}
+];
+function openModal(i){
+  const s=services[i];
+  document.getElementById('modalTitle').textContent=s.title;
+  document.getElementById('modalDesc').textContent=s.desc;
+  document.getElementById('modalImg').style.background='url('+serviceImgs[i]+') center/cover no-repeat';
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){document.getElementById('modalOverlay').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('modalOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+
+// ===== GALLERY =====
+const track=document.getElementById('galleryTrack');
+document.getElementById('galleryPrev').addEventListener('click',()=>track.scrollBy({left:-320,behavior:'smooth'}));
+document.getElementById('galleryNext').addEventListener('click',()=>track.scrollBy({left:320,behavior:'smooth'}));
+
+// ===== FAQ =====
+document.querySelectorAll('.faq-question').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement,answer=item.querySelector('.faq-answer'),isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-answer').style.maxHeight=null});
+    if(!isOpen){item.classList.add('open');answer.style.maxHeight=answer.scrollHeight+'px'}
+  });
+});
+
+// ===== CONTACT FORM =====
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();let valid=true;
+  const fields=[
+    {id:'cName',err:'cNameErr',test:v=>v.trim().length>=2},
+    {id:'cPhone',err:'cPhoneErr',test:v=>/^(\+33|0)[1-9]\d{8}$/.test(v.replace(/\s/g,''))},
+    {id:'cEmail',err:'cEmailErr',test:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)},
+    {id:'cMsg',err:'cMsgErr',test:v=>v.trim().length>=10}
+  ];
+  fields.forEach(f=>{
+    const el=document.getElementById(f.id),err=document.getElementById(f.err);
+    if(!f.test(el.value)){el.classList.add('error');err.classList.add('visible');valid=false}
+    else{el.classList.remove('error');err.classList.remove('visible')}
+  });
+  if(valid){document.getElementById('contactForm').style.display='none';document.getElementById('formSuccess').classList.add('visible')}
+});
+
+// ===== FLOATING WIDGET =====
+const floatToggle=document.getElementById('floatToggle'),floatExpanded=document.getElementById('floatExpanded');
+floatToggle.addEventListener('click',()=>floatExpanded.classList.toggle('open'));
+
+// ===== COOKIE =====
+function closeCookie(){document.getElementById('cookieBanner').classList.remove('show')}
+
+// ===== ESTIMATOR POPUP (mobile) =====
+function openEstimatorPopup(){
+  document.getElementById('estPopupOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeEstimatorPopup(){
+  document.getElementById('estPopupOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+let popupStep=1;
+function estSelectPopup(el,step){
+  el.parentElement.querySelectorAll('.est-option').forEach(o=>o.classList.remove('selected'));
+  el.classList.add('selected');
+  setTimeout(()=>goToPopupStep(step+1),300);
+}
+function estBackPopup(step){goToPopupStep(step)}
+function goToPopupStep(step){
+  popupStep=step;
+  document.querySelectorAll('.est-step-popup').forEach(s=>{s.classList.remove('active');s.style.display='none'});
+  const target=document.querySelector('.est-step-popup[data-step="'+step+'"]');
+  if(target){target.classList.add('active');target.style.display='block'}
+  document.querySelector('.est-progress-bar-popup').style.width=(step/5*100)+'%';
+}
+// Init: hide non-active popup steps
+document.querySelectorAll('.est-step-popup:not(.active)').forEach(s=>s.style.display='none');
+
+// ===== SCROLL REVEAL =====
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
